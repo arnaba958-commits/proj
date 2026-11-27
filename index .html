@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1e1510">
+  <meta name="description" content="وَتَر - سوق مصري لبيع وشراء وتبديل الآلات الموسيقية ومعدات الاستوديو.">
+  <title>وَتَر | سوق الآلات الموسيقية في مصر</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- مفتاح التحكم في الوضع الليلي وقائمة الموبايل باستخدام CSS فقط -->
+  <input type="checkbox" id="theme-toggle" class="state-checkbox" aria-hidden="true">
+  <input type="checkbox" id="mobile-menu-toggle" class="state-checkbox" aria-hidden="true">
+
+  <div class="app-shell">
+    <!-- الهيدر -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-btn" aria-label="الصفحة الرئيسية">
+          <span class="brand-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></svg>
+          </span>
+          <span class="brand-text">
+            <strong class="brand-title">وَتَر</strong>
+            <small class="brand-sub">سوق الموسيقى المصري</small>
+          </span>
+        </a>
+
+        <nav class="desktop-nav">
+          <a href="#top" class="nav-link">الرئيسية</a>
+          <a href="#market" class="nav-link">تصفح الإعلانات</a>
+          <a href="#favorites-section" class="nav-link">المفضلة</a>
+          <a href="#dashboard-section" class="nav-link">حسابي</a>
+        </nav>
+
+        <div class="header-actions">
+          <label for="theme-toggle" class="icon-btn" title="تغيير المظهر" aria-label="تغيير المظهر">
+            <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+            <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </label>
+
+          <a href="#favorites-section" class="icon-btn badge-wrap" title="المفضلة" aria-label="المفضلة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+            <span class="fav-badge">2</span>
+          </a>
+
+          <a href="#modal-add" class="btn btn-primary hide-mobile">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5v14"/></svg>
+            أضف إعلان
+          </a>
+
+          <a href="#modal-login" class="btn btn-dark">دخول</a>
+
+          <label for="mobile-menu-toggle" class="icon-btn mobile-menu-btn" aria-label="القائمة">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+          </label>
+        </div>
+      </div>
+
+      <!-- قائمة الموبايل -->
+      <div class="mobile-menu">
+        <div class="mobile-menu-grid">
+          <a href="#top" class="mobile-nav-item">الرئيسية</a>
+          <a href="#favorites-section" class="mobile-nav-item">المفضلة</a>
+          <a href="#dashboard-section" class="mobile-nav-item">حسابي</a>
+          <a href="#modal-add" class="mobile-nav-item mobile-nav-primary">أضف إعلان</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- المحتوى الرئيسي -->
+    <main id="top" class="container main-content">
+
+      <!-- قسم البطل Hero -->
+      <section class="hero-banner">
+        <div class="hero-circle"></div>
+        <div class="hero-content">
+          <span class="hero-pill">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
+            مجتمع الموسيقيين في مصر
+          </span>
+          <h1 class="hero-title">آلتك اللي بتحلم بيها<br><span>هتلاقيها هنا.</span></h1>
+          <p class="hero-desc">بيع، اشتري، أو بدّل آلتك الموسيقية بسهولة وأمان. اكتشف مئات الاختيارات من العازفين المحترفين ومتاجر الموسيقى في مكان واحد.</p>
+          <div class="hero-actions">
+            <a href="#modal-add" class="btn btn-primary">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5v14"/></svg>
+              اعرض آلتك للبيع
+            </a>
+            <a href="#market" class="btn-hero-ghost">اكتشف الإعلانات</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- شريط الإحصائيات -->
+      <section class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7.5 4.27 9 5.15"/><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg>
+          </span>
+          <div>
+            <strong class="stat-value">8</strong>
+            <p class="stat-label">إعلان متاح</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </span>
+          <div>
+            <strong class="stat-value">7</strong>
+            <p class="stat-label">بائع مسجل</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+          </span>
+          <div>
+            <strong class="stat-value">4</strong>
+            <p class="stat-label">إعلان يقبل البدل</p>
+          </div>
+        </div>
+
+        <div class="stat-card">
+          <span class="stat-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          </span>
+          <div>
+            <strong class="stat-value">3</strong>
+            <p class="stat-label">محافظة</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم السوق والفلاتر -->
+      <section id="market" class="market-section">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">اكتشف واختار</span>
+            <h2 class="section-title">سوق الآلات الموسيقية</h2>
+            <p class="section-sub">استخدم الفلاتر للوصول للآلة المناسبة لميزانيتك.</p>
+          </div>
+          <span class="count-pill">8 إعلانات</span>
+        </div>
+
+        <form class="filters-box" action="#market">
+          <label class="search-wrap">
+            <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input type="search" placeholder="ابحث باسم الآلة أو الماركة أو البائع..." class="control-input search-input">
+          </label>
+
+          <select class="control-input" aria-label="القسم">
+            <option value="all">كل الأقسام</option>
+            <option value="oriental">آلات شرقية</option>
+            <option value="guitars">جيتار وباص</option>
+            <option value="keys">بيانو وكيبورد</option>
+            <option value="studio">معدات استوديو</option>
+            <option value="drums">درامز وإيقاع</option>
+            <option value="strings">آلات وترية</option>
+            <option value="accessories">إكسسوارات</option>
+          </select>
+
+          <select class="control-input" aria-label="المحافظة">
+            <option value="">كل المحافظات</option>
+            <option>القاهرة</option>
+            <option>الجيزة</option>
+            <option>الإسكندرية</option>
+            <option>الدقهلية</option>
+            <option>الشرقية</option>
+            <option>الغربية</option>
+            <option>المنوفية</option>
+            <option>البحيرة</option>
+            <option>القليوبية</option>
+            <option>أسيوط</option>
+            <option>سوهاج</option>
+            <option>الأقصر</option>
+            <option>أسوان</option>
+          </select>
+
+          <select class="control-input" aria-label="الحالة">
+            <option value="">كل الحالات</option>
+            <option value="NEW">جديد بالكرتونة</option>
+            <option value="LIKE_NEW">كسر زيرو</option>
+            <option value="GOOD">حالة ممتازة</option>
+            <option value="USED">مستعمل</option>
+          </select>
+
+          <select class="control-input" aria-label="نوع العرض">
+            <option value="">بيع أو بدل</option>
+            <option value="SELL">للبيع فقط</option>
+            <option value="SWAP">للبدل فقط</option>
+            <option value="BOTH">بيع أو بدل</option>
+          </select>
+
+          <div class="price-range-group">
+            <input type="number" min="0" placeholder="أقل سعر" class="control-input">
+            <input type="number" min="0" placeholder="أعلى سعر" class="control-input">
+          </div>
+
+          <select class="control-input" aria-label="الترتيب">
+            <option value="newest">الأحدث أولاً</option>
+            <option value="oldest">الأقدم أولاً</option>
+            <option value="low">السعر: الأقل</option>
+            <option value="high">السعر: الأعلى</option>
+          </select>
+
+          <button type="reset" class="btn btn-outline">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
+            مسح الفلاتر
+          </button>
+        </form>
+
+        <!-- شبكة الإعلانات الـ 8 -->
+        <div class="listings-grid">
+
+          <!-- بطاقة 1 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n1" class="card-cover-link" aria-label="عرض تفاصيل عود مصري أصيل">
+                <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=85" alt="عود مصري أصيل صناعة محمد فاضل" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox" checked>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">بيع أو بدل</span>
+              <span class="card-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                بائع موثق
+              </span>
+            </div>
+            <a href="#detail-n1" class="card-body">
+              <div class="card-meta">آلات شرقية • محمد فاضل</div>
+              <h3 class="card-title">عود مصري أصيل صناعة محمد فاضل</h3>
+              <div class="card-price">١٤٬٥٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  القاهرة - المعادي
+                </span>
+                <span>كسر زيرو</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 2 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n2" class="card-cover-link" aria-label="عرض تفاصيل Fender Player Stratocaster">
+                <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1000&q=85" alt="Fender Player Stratocaster كهربائي" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">بيع أو بدل</span>
+            </div>
+            <a href="#detail-n2" class="card-body">
+              <div class="card-meta">جيتار وباص • Fender</div>
+              <h3 class="card-title">Fender Player Stratocaster كهربائي</h3>
+              <div class="card-price">٣٨٬٠٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  الإسكندرية - سموحة
+                </span>
+                <span>كسر زيرو</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 3 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n3" class="card-cover-link" aria-label="عرض تفاصيل أورج Korg PA700">
+                <img src="https://images.unsplash.com/photo-1520523839896-51322080a950?auto=format&fit=crop&w=1000&q=85" alt="أورج Korg PA700 Oriental" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox" checked>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">للبيع فقط</span>
+              <span class="card-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                بائع موثق
+              </span>
+            </div>
+            <a href="#detail-n3" class="card-body">
+              <div class="card-meta">بيانو وكيبورد • Korg</div>
+              <h3 class="card-title">أورج Korg PA700 Oriental</h3>
+              <div class="card-price">٥٦٬٠٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  الجيزة - المهندسين
+                </span>
+                <span>حالة ممتازة</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 4 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n4" class="card-cover-link" aria-label="عرض تفاصيل قانون تركي 79 عربة">
+                <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=1000&q=85" alt="قانون تركي 79 عربة مع شنطة" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">بيع أو بدل</span>
+            </div>
+            <a href="#detail-n4" class="card-body">
+              <div class="card-meta">آلات شرقية • Ejder</div>
+              <h3 class="card-title">قانون تركي 79 عربة مع شنطة</h3>
+              <div class="card-price">٢٢٬٠٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  القاهرة - مدينة نصر
+                </span>
+                <span>كسر زيرو</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 5 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n5" class="card-cover-link" aria-label="عرض تفاصيل Focusrite Scarlett 2i2">
+                <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=85" alt="Focusrite Scarlett 2i2 الجيل الرابع" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">للبيع فقط</span>
+              <span class="card-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                بائع موثق
+              </span>
+            </div>
+            <a href="#detail-n5" class="card-body">
+              <div class="card-meta">معدات استوديو • Focusrite</div>
+              <h3 class="card-title">Focusrite Scarlett 2i2 الجيل الرابع</h3>
+              <div class="card-price">١١٬٢٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  الجيزة - الدقي
+                </span>
+                <span>جديد بالكرتونة</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 6 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n6" class="card-cover-link" aria-label="عرض تفاصيل طبلة إسكندراني صدف طبيعي">
+                <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=1000&q=85" alt="طبلة إسكندراني صدف طبيعي" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">للبيع فقط</span>
+            </div>
+            <a href="#detail-n6" class="card-body">
+              <div class="card-meta">درامز وإيقاع • صناعة يدوية</div>
+              <h3 class="card-title">طبلة إسكندراني صدف طبيعي</h3>
+              <div class="card-price">٤٬٢٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  الإسكندرية - محطة الرمل
+                </span>
+                <span>جديد بالكرتونة</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 7 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n7" class="card-cover-link" aria-label="عرض تفاصيل بيانو رقمي Yamaha P-125">
+                <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=1000&q=85" alt="بيانو رقمي Yamaha P-125" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">للبيع فقط</span>
+            </div>
+            <a href="#detail-n7" class="card-body">
+              <div class="card-meta">بيانو وكيبورد • Yamaha</div>
+              <h3 class="card-title">بيانو رقمي Yamaha P-125</h3>
+              <div class="card-price">٢٦٬٥٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  القاهرة - مصر الجديدة
+                </span>
+                <span>حالة ممتازة</span>
+              </div>
+            </a>
+          </article>
+
+          <!-- بطاقة 8 -->
+          <article class="listing-card">
+            <div class="card-media">
+              <a href="#detail-n8" class="card-cover-link" aria-label="عرض تفاصيل درامز كامل 5 قطع">
+                <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=1000&q=85" alt="درامز كامل 5 قطع" loading="lazy" class="card-img">
+              </a>
+              <label class="card-fav-btn" title="إضافة للمفضلة">
+                <input type="checkbox" class="fav-checkbox">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+              </label>
+              <span class="card-type-badge">بيع أو بدل</span>
+              <span class="card-verified-badge">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></svg>
+                بائع موثق
+              </span>
+            </div>
+            <a href="#detail-n8" class="card-body">
+              <div class="card-meta">درامز وإيقاع • Pearl</div>
+              <h3 class="card-title">درامز كامل 5 قطع</h3>
+              <div class="card-price">١٨٬٥٠٠ ج.م</div>
+              <div class="card-footer">
+                <span class="card-loc">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                  الجيزة - 6 أكتوبر
+                </span>
+                <span>مستعمل</span>
+              </div>
+            </a>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- قسم المفضلة -->
+      <section id="favorites-section" class="panel-card">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">المحفوظات</span>
+            <h2 class="section-title">إعلاناتك المفضلة</h2>
+            <p class="section-sub">الآلات التي قمت بحفظها للرجوع إليها لاحقاً</p>
+          </div>
+          <span class="count-pill">2 إعلان محفوظ</span>
+        </div>
+        <div class="dash-list">
+          <div class="dash-list-item">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=400&q=80" class="dash-thumb" alt="عود مصري">
+            <div class="dash-item-info">
+              <strong>عود مصري أصيل صناعة محمد فاضل</strong>
+              <span class="price-inline">١٤٬٥٠٠ ج.م • القاهرة</span>
+            </div>
+            <a href="#detail-n1" class="btn btn-outline">التفاصيل</a>
+          </div>
+          <div class="dash-list-item">
+            <img src="https://images.unsplash.com/photo-1520523839896-51322080a950?auto=format&fit=crop&w=400&q=80" class="dash-thumb" alt="أورج Korg">
+            <div class="dash-item-info">
+              <strong>أورج Korg PA700 Oriental</strong>
+              <span class="price-inline">٥٦٬٠٠٠ ج.م • الجيزة</span>
+            </div>
+            <a href="#detail-n3" class="btn btn-outline">التفاصيل</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- قسم لوحة التحكم وحسابي -->
+      <section id="dashboard-section" class="panel-card">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">مساحتك الشخصية</span>
+            <h2 class="section-title">لوحة تحكم البائع</h2>
+            <p class="section-sub">إدارة إعلاناتك وعروض التبديل والمفضلة.</p>
+          </div>
+          <a href="#modal-add" class="btn btn-primary">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5v14"/></svg>
+            إعلان جديد
+          </a>
+        </div>
+
+        <div class="dashboard-stats">
+          <div class="stat-box-mini">
+            <strong>2</strong>
+            <span>إعلاناتي النشطة</span>
+          </div>
+          <div class="stat-box-mini">
+            <strong>2</strong>
+            <span>المفضلة</span>
+          </div>
+          <div class="stat-box-mini">
+            <strong>1</strong>
+            <span>عروض البدل</span>
+          </div>
+        </div>
+
+        <div class="dash-sub-block">
+          <h3 class="desc-heading">عروض البدل الواردة</h3>
+          <div class="review-item">
+            <strong>جيتار كهربائي Ibanez RG</strong> مقابل <strong>عود مصري أصيل صناعة محمد فاضل</strong>
+            <span class="section-sub block-meta">فرق السعر: ٢٬٠٠٠ ج.م — الحالة: بانتظار التواصل</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- بانر الدعوة للإضافة CTA -->
+      <section class="cta-banner">
+        <div>
+          <h2 class="cta-title">عندك آلة مش بتستخدمها؟</h2>
+          <p class="cta-desc">اعرضها للبيع أو التبديل ووصل لآلاف المهتمين بالموسيقى في مصر.</p>
+        </div>
+        <a href="#modal-add" class="btn btn-dark">أضف إعلانك الآن</a>
+      </section>
+
+    </main>
+
+    <!-- الفوتر -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-col">
+          <div class="footer-brand">
+            <span class="footer-brand-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="8" cy="18" r="4"/><path d="M12 18V2l7 4"/></svg>
+            </span>
+            <span>وَتَر</span>
+          </div>
+          <p class="footer-desc">مساحتك المتكاملة لاكتشاف الآلات الموسيقية وبيعها وشرائها وتبادلها مع مجتمع الموسيقيين في مصر.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">تصفح المنصة</h4>
+          <ul class="footer-links">
+            <li><a href="#market">كل الإعلانات</a></li>
+            <li><a href="#favorites-section">المفضلة</a></li>
+            <li><a href="#dashboard-section">لوحة التحكم</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">الأقسام الشائعة</h4>
+          <ul class="footer-links">
+            <li>آلات شرقية</li>
+            <li>جيتار وباص</li>
+            <li>بيانو وكيبورد</li>
+            <li>معدات استوديو</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4 class="footer-heading">معلومة مهمة</h4>
+          <p class="footer-desc">هذه نسخة واجهة أمامية مبنية بالكامل باستخدام HTML و CSS فقط بتصميم متجاوب ووضع ليلي مدمج.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 وَتَر — منصة الآلات الموسيقية في مصر
+      </div>
+    </footer>
+
+    <!-- ================= النوافذ المنبثقة (CSS :target Modals) ================= -->
+
+    <!-- نافذة تسجيل الدخول -->
+    <div id="modal-login" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h2 class="modal-title">تسجيل الدخول / إنشاء حساب</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <form action="#dashboard-section" class="form-stack">
+          <div>
+            <label class="field-label">الاسم</label>
+            <input required minlength="2" maxlength="50" placeholder="اكتب اسمك" class="field">
+          </div>
+          <div>
+            <label class="field-label">رقم الموبايل</label>
+            <input required type="tel" pattern="01[0125][0-9]{8}" placeholder="01012345678" class="field" dir="ltr">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">متابعة</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- نافذة إضافة إعلان -->
+    <div id="modal-add" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">إضافة إعلان جديد</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <form action="#market" class="form-grid-2">
+          <div class="col-span-2">
+            <label class="field-label">اسم الآلة / عنوان الإعلان *</label>
+            <input required maxlength="90" class="field" placeholder="مثال: جيتار Yamaha F310">
+          </div>
+          <div>
+            <label class="field-label">القسم *</label>
+            <select class="field" required>
+              <option>آلات شرقية</option>
+              <option>جيتار وباص</option>
+              <option>بيانو وكيبورد</option>
+              <option>معدات استوديو</option>
+              <option>درامز وإيقاع</option>
+              <option>آلات وترية</option>
+              <option>إكسسوارات</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label">الماركة *</label>
+            <input required maxlength="50" class="field" placeholder="Yamaha">
+          </div>
+          <div>
+            <label class="field-label">الحالة *</label>
+            <select class="field">
+              <option>جديد بالكرتونة</option>
+              <option>كسر زيرو</option>
+              <option>حالة ممتازة</option>
+              <option>مستعمل</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label">نوع العرض *</label>
+            <select class="field">
+              <option>للبيع فقط</option>
+              <option>للبدل فقط</option>
+              <option>بيع أو بدل</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label">السعر بالجنيه *</label>
+            <input type="number" min="1" required class="field" placeholder="مثال: 5000">
+          </div>
+          <div>
+            <label class="field-label">المحافظة *</label>
+            <input required maxlength="30" class="field" placeholder="القاهرة">
+          </div>
+          <div class="col-span-2">
+            <label class="field-label">المدينة / المنطقة *</label>
+            <input required maxlength="40" class="field" placeholder="المعادي">
+          </div>
+          <div class="col-span-2">
+            <label class="field-label">رابط صورة الإعلان (اختياري)</label>
+            <input type="url" class="field" placeholder="https://...">
+          </div>
+          <div class="col-span-2">
+            <label class="field-label">الوصف *</label>
+            <textarea required maxlength="1200" rows="3" class="field" placeholder="اكتب تفاصيل الآلة وحالتها والإكسسوارات..."></textarea>
+          </div>
+          <div class="col-span-2">
+            <label class="field-label">الآلة المطلوبة للبدل (اختياري)</label>
+            <input maxlength="150" class="field" placeholder="مثال: جيتار كهربائي">
+          </div>
+          <div class="col-span-2">
+            <button type="submit" class="btn btn-primary btn-full">نشر الإعلان</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 1 -->
+    <div id="detail-n1" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">عود مصري أصيل صناعة محمد فاضل</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=85" alt="عود مصري" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">١٤٬٥٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>محمد فاضل</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>كسر زيرو</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>بيع أو بدل</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>القاهرة - المعادي</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>مقام للموسيقى ✓</strong></div>
+        </div>
+        <div class="wanted-box">
+          <strong>مطلوب للبدل:</strong>
+          <p>عود كهربائي أو كيبورد Yamaha</p>
+        </div>
+        <p class="desc-text">عود مصري بصوت دافئ ورخيم. وجه أرز كندي ومفاتيح أبانوس، مع شنطة هارد كيس.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+          <a href="#modal-swap" class="btn btn-swap">اقترح تبديل</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 2 -->
+    <div id="detail-n2" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">Fender Player Stratocaster كهربائي</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1564186763535-ebb21ef5277f?auto=format&fit=crop&w=1000&q=85" alt="Fender Stratocaster" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">٣٨٬٠٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Fender</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>كسر زيرو</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>بيع أو بدل</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>الإسكندرية - سموحة</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>كريم عادل</strong></div>
+        </div>
+        <div class="wanted-box">
+          <strong>مطلوب للبدل:</strong>
+          <p>Gibson Les Paul أو Fender Telecaster</p>
+        </div>
+        <p class="desc-text">جيتار كهربائي بحالة ممتازة، أوتار جديدة والسيت أب مضبوط.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+          <a href="#modal-swap" class="btn btn-swap">اقترح تبديل</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 3 -->
+    <div id="detail-n3" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">أورج Korg PA700 Oriental</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1520523839896-51322080a950?auto=format&fit=crop&w=1000&q=85" alt="Korg PA700" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">٥٦٬٠٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Korg</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>حالة ممتازة</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>للبيع فقط</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>الجيزة - المهندسين</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>دار الوتر للموسيقى ✓</strong></div>
+        </div>
+        <p class="desc-text">أورج شرقي بحالة ممتازة، مع ستاند وشنطة.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 4 -->
+    <div id="detail-n4" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">قانون تركي 79 عربة مع شنطة</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1511192336575-5a79af67a629?auto=format&fit=crop&w=1000&q=85" alt="قانون تركي" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">٢٢٬٠٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Ejder</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>كسر زيرو</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>بيع أو بدل</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>القاهرة - مدينة نصر</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>أحمد مراد</strong></div>
+        </div>
+        <div class="wanted-box">
+          <strong>مطلوب للبدل:</strong>
+          <p>كمان احترافي 4/4</p>
+        </div>
+        <p class="desc-text">قانون بصوت نقي واستقرار في الدوزان، مع شنطة.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+          <a href="#modal-swap" class="btn btn-swap">اقترح تبديل</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 5 -->
+    <div id="detail-n5" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">Focusrite Scarlett 2i2 الجيل الرابع</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=1000&q=85" alt="Focusrite Scarlett" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">١١٬٢٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Focusrite</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>جديد بالكرتونة</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>للبيع فقط</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>الجيزة - الدقي</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>دار الوتر للموسيقى ✓</strong></div>
+        </div>
+        <p class="desc-text">كارت صوت جديد مناسب لتسجيل الفوكال والجيتار في الهوم ستوديو.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 6 -->
+    <div id="detail-n6" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">طبلة إسكندراني صدف طبيعي</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=1000&q=85" alt="طبلة إسكندراني" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">٤٬٢٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>صناعة يدوية</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>جديد بالكرتونة</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>للبيع فقط</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>الإسكندرية - محطة الرمل</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>محمود الصياد</strong></div>
+        </div>
+        <p class="desc-text">طبلة سومباطي مطعمة بالصدف الطبيعي مع شنطة مبطنة.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 7 -->
+    <div id="detail-n7" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">بيانو رقمي Yamaha P-125</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1524863479829-916d8e77f114?auto=format&fit=crop&w=1000&q=85" alt="Yamaha P-125" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">٢٦٬٥٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Yamaha</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>حالة ممتازة</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>للبيع فقط</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>القاهرة - مصر الجديدة</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>سارة محمود</strong></div>
+        </div>
+        <p class="desc-text">بيانو رقمي مناسب للتدريب والعزف المنزلي، يعمل بكفاءة.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة تفاصيل الإعلان 8 -->
+    <div id="detail-n8" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel modal-wide">
+        <div class="modal-header">
+          <h2 class="modal-title">درامز كامل 5 قطع</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <img src="https://images.unsplash.com/photo-1519892300165-cb5542fb47c7?auto=format&fit=crop&w=1000&q=85" alt="درامز Pearl" class="modal-detail-img">
+        <div class="specs-grid">
+          <div class="spec-box"><small>السعر</small><strong class="price-highlight">١٨٬٥٠٠ ج.م</strong></div>
+          <div class="spec-box"><small>الماركة</small><strong>Pearl</strong></div>
+          <div class="spec-box"><small>الحالة</small><strong>مستعمل</strong></div>
+          <div class="spec-box"><small>نوع العرض</small><strong>بيع أو بدل</strong></div>
+          <div class="spec-box"><small>المكان</small><strong>الجيزة - 6 أكتوبر</strong></div>
+          <div class="spec-box"><small>البائع</small><strong>استوديو الإيقاع ✓</strong></div>
+        </div>
+        <div class="wanted-box">
+          <strong>مطلوب للبدل:</strong>
+          <p>جيتار كهربائي أو كارت صوت</p>
+        </div>
+        <p class="desc-text">طقم درامز مناسب للبروفات، مع بعض الإكسسوارات.</p>
+        <div class="modal-actions-row">
+          <a target="_blank" rel="noopener" href="https://wa.me/201013372761" class="btn btn-whatsapp">تواصل عبر واتساب</a>
+          <a href="#modal-swap" class="btn btn-swap">اقترح تبديل</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- نافذة اقتراح تبديل -->
+    <div id="modal-swap" class="modal-backdrop">
+      <a href="#close" class="modal-overlay-close" aria-label="إغلاق"></a>
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h2 class="modal-title">إرسال عرض تبديل</h2>
+          <a href="#close" class="icon-btn" aria-label="إغلاق">✕</a>
+        </div>
+        <form action="#dashboard-section" class="form-stack">
+          <div>
+            <label class="field-label">اسم آلتك المعروضة *</label>
+            <input required class="field" placeholder="مثال: جيتار كهربائي Ibanez">
+          </div>
+          <div>
+            <label class="field-label">تفاصيل الآلة</label>
+            <textarea rows="2" class="field" placeholder="الحالة والماركة والتفاصيل"></textarea>
+          </div>
+          <div>
+            <label class="field-label">فرق السعر (اختياري)</label>
+            <input type="number" class="field" value="0">
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">إرسال العرض</button>
+        </form>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
